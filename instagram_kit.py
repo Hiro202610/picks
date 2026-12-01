@@ -18,7 +18,7 @@ import auto_updater as a
 OUT = a.ROOT / "instagram"
 SITE = "https://hiro202610.github.io/picks"
 IG_SIZE = (1080, 1350)
-IG_DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
+IG_DISCLOSURE = a.DISCLOSURE
 COMMON_TAGS = ["#amazonfinds", "#founditonamazon"]
 BRAND_TAGS = {
     "COSRX": ["#COSRX", "#koreanskincare", "#kbeauty"],
@@ -41,7 +41,7 @@ def crop_4x5(src, dst):
 
 def caption(p, row):
     title = row["Pin_Title"].removeprefix(a.SPONSORED_TITLE_PREFIX)
-    first = f"#ad Sponsored | {title}" if p.get("sponsored") else title
+    first = f"#ad Sponsored | {title}" if p.get("sponsored") and a.TRACKING_ID else title
     tags = [w for w in row["Pin_Description"].split() if w.startswith("#") and w.lower() != "#ad"]
     for brand, extra in BRAND_TAGS.items():
         if brand.lower() in p["title"].lower():
@@ -54,7 +54,7 @@ def caption(p, row):
     tags = uniq[:10]
     lines = [first, "", p["summary"], ""]
     lines += [f"✨ {pt}" for pt in p["points"]]
-    lines += ["", "🛒 Shop it: tap the link in my bio → The Curated Nest", "", IG_DISCLOSURE, "", " ".join(tags)]
+    lines += ["", "🛒 Shop it: tap the link in my bio → The Curated Nest", ""] + ([IG_DISCLOSURE, ""] if IG_DISCLOSURE else []) + [" ".join(tags)]
     return "\n".join(lines)
 
 

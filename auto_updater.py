@@ -39,7 +39,8 @@ from datetime import date
 from pathlib import Path
 
 # ===== 設定 =====
-TRACKING_ID = "awd2501-20"
+# アソシエイトのアカウントがない間は空にする（タグなしの通常リンクになる）。再承認されたら新しいIDを入れる
+TRACKING_ID = ""
 SITE_URL = "https://hiro202610.github.io/picks/"
 MODEL = "claude-opus-5-5"
 
@@ -74,7 +75,7 @@ ASIN_RE = re.compile(r"^[A-Z0-9]{10}$")
 ASIN_IN_URL_RE = re.compile(r"/dp/([A-Z0-9]{10})")
 PIN_TITLE_MAX = 100
 PIN_DESC_MAX = 500  # Pinterest の説明文上限
-DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
+DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases." if TRACKING_ID else ""
 # ブランドのキャンペーン商品（リサーチファイルで "sponsored": true）に付ける表記。先頭に置いて必ず見えるようにする
 SPONSORED_TITLE_PREFIX = "Ad | "
 SPONSORED_PREFIX = "#ad Sponsored: I earn a commission from this brand. "
@@ -339,11 +340,11 @@ def build_items(raw: list[dict], genre: str, count: int, products: list[dict]) -
             "category": category,
             "summary": r["summary"].strip(),
             "points": [p.strip() for p in r["points"]][:3],
-            "affiliateUrl": f"https://www.amazon.com/dp/{asin}?tag={TRACKING_ID}",
+            "affiliateUrl": f"https://www.amazon.com/dp/{asin}" + (f"?tag={TRACKING_ID}" if TRACKING_ID else ""),
             "badge": r.get("badge") or "Editor's Pick",
         }
         # Creator Connections のキャンペーン商品は「Ad」を見える位置に入れる（規約: unavoidable disclosure）
-        sponsored = bool(r.get("sponsored"))
+        sponsored = bool(r.get("sponsored")) and bool(TRACKING_ID)
         if sponsored:
             product["sponsored"] = True
             if r.get("campaign_end"):
@@ -355,7 +356,7 @@ def build_items(raw: list[dict], genre: str, count: int, products: list[dict]) -
         body = (r.get("pin_description") or product["summary"]).strip()
         head = SPONSORED_PREFIX if sponsored else ""
         brand_note = f" {r['brand_disclosure'].strip()}" if r.get("brand_disclosure") else ""
-        tail = f" {DISCLOSURE}{brand_note}\n\n{' '.join(tags)}"
+        tail = f"{' ' + DISCLOSURE if DISCLOSURE else ''}{brand_note}\n\n{' '.join(tags)}"
         if len(head) + len(body) + len(tail) > PIN_DESC_MAX:
             body = body[: PIN_DESC_MAX - len(head) - len(tail) - 1].rsplit(" ", 1)[0] + "…"
         body = head + body

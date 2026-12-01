@@ -2,12 +2,12 @@
 
 画像をスマホに保存し、本文をコピーして投稿してください。
 
-## item_20261121_02 【キャンペーン】COSRX 6 Peptide Skin Booster Toner Serum, 5.07 fl oz
+## item_20261121_02 COSRX 6 Peptide Skin Booster Toner Serum, 5.07 fl oz
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261121_02.jpg
 
 ```
-#ad Sponsored | COSRX Peptide Toner Serum | Easy K-Beauty Glow Routine Step
+COSRX Peptide Toner Serum | Easy K-Beauty Glow Routine Step
 
 A lightweight, toner-like serum with six peptides, including copper peptides, that sinks in fast as the first step of your routine. Skin looks smoother and more radiant, and it layers easily under moisturizer.
 
@@ -17,17 +17,15 @@ A lightweight, toner-like serum with six peptides, including copper peptides, th
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #KBeauty #KoreanSkincare #COSRX #SkincareRoutine #AmazonFinds #founditonamazon
 ```
 
-## item_20261125_14 【キャンペーン】COSRX The Blue Copper Peptide Bakuchiol Plump Glow Serum, 1.69 fl oz
+## item_20261125_14 COSRX The Blue Copper Peptide Bakuchiol Plump Glow Serum, 1.69 fl oz
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261125_14.jpg
 
 ```
-#ad Sponsored | COSRX Blue Copper Peptide Serum | K-Beauty Glow Serum for Plump Skin
+COSRX Blue Copper Peptide Serum | K-Beauty Glow Serum for Plump Skin
 
 A daily serum with 0.5% copper peptide and 0.25% bakuchiol that helps skin look plumper, smoother and more radiant. It's gentle enough for everyday use, morning or night.
 
@@ -36,8 +34,6 @@ A daily serum with 0.5% copper peptide and 0.25% bakuchiol that helps skin look 
 ✨ Gentle daily formula for AM or PM
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #KoreanSkincare #COSRX #KBeauty #SkincareRoutine #GlowingSkin #amazonfinds #founditonamazon
 ```
@@ -57,8 +53,6 @@ This cloud-soft fleece throw is the easiest way to make a sofa or bed feel insta
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #CozyHomeDecor #ThrowBlanket #NeutralDecor #LivingRoomInspo #HyggeHome #amazonfinds #founditonamazon
 ```
 
@@ -76,8 +70,6 @@ A pair of plush velvet covers that instantly makes a sofa look styled and expens
 ✨ Warm beige shade that layers with any neutral palette
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #ThrowPillows #CozyHomeDecor #NeutralHome #SofaStyling #BeigeAesthetic #amazonfinds #founditonamazon
 ```
@@ -97,8 +89,6 @@ Get the warm, candlelit glow you love with none of the worry. Scatter these batt
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #CozyNights #CandleDecor #HyggeHome #CozyHomeDecor #MantelDecor #amazonfinds #founditonamazon
 ```
 
@@ -116,8 +106,6 @@ A pair of glowing white birch trees that instantly makes a mantel, entryway or b
 ✨ Styles beautifully on mantels, consoles and window nooks
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #WinterDecor #MantelDecor #CozyDecor #ChristmasDecorIdeas #HolidayHome #amazonfinds #founditonamazon
 ```
@@ -137,8 +125,6 @@ The cult-favorite overnight lip mask that makes dry, winter lips feel soft and s
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #KBeauty #LipCare #SelfCareNight #StockingStuffers #BeautyFinds #amazonfinds #founditonamazon
 ```
 
@@ -156,8 +142,6 @@ A rich, foaming K-beauty cleanser that helps lift away the day for a fresh, smoo
 ✨ Pairs perfectly with medicube Zero Pore Pads
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #KBeauty #SkincareRoutine #FaceCleanser #GlassSkin #BeautyFinds #amazonfinds #founditonamazon
 ```
@@ -177,8 +161,6 @@ A calm, all-in-one sound machine and night light that helps build a soothing bed
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #NurseryIdeas #BabyRegistry #NeutralNursery #BedtimeRoutine #DreamyNursery #amazonfinds #founditonamazon
 ```
 
@@ -196,8 +178,6 @@ A sweet egg-shaped night light that bathes the room in a soft, gentle glow. Choo
 ✨ Perfect for nightstands, shelves and changing tables
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #NurseryDecor #NightLight #DreamyNursery #NurseryIdeas #BabyRoomIdeas #amazonfinds #founditonamazon
 ```
@@ -217,8 +197,6 @@ A whimsical pink castle tent that turns any corner into a magical hideaway for l
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #KidsRoomIdeas #PlayroomDecor #ReadingNook #PrincessRoom #GiftsForGirls #amazonfinds #founditonamazon
 ```
 
@@ -236,8 +214,6 @@ A soft beige lace-and-chiffon canopy with playful pom pom trim that adds instant
 ✨ Creates a cozy reading nook or big-kid bed canopy
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #ReadingNook #KidsRoomDecor #DreamyNursery #NeutralKidsRoom #PlayroomIdeas #amazonfinds #founditonamazon
 ```
@@ -257,8 +233,6 @@ A charming porcelain carriage bank that doubles as a fairy-tale nursery keepsake
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #BabyShowerGift #NurseryDecor #PrincessNursery #KeepsakeGift #DreamyNursery #amazonfinds #founditonamazon
 ```
 
@@ -276,8 +250,6 @@ A fairy-tale castle bank that adds a touch of magic to any nursery shelf. Start 
 ✨ A meaningful gift for new babies and birthdays
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #PrincessNursery #NurseryShelf #FirstBirthdayGift #BabyGiftIdeas #DreamyNursery #amazonfinds #founditonamazon
 ```
@@ -297,8 +269,6 @@ A clever corner hammock that turns a pile of plushies into a cute, tidy display.
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #KidsRoomOrganization #ToyStorage #PlayroomIdeas #NurseryOrganization #KidsRoomDecor #amazonfinds #founditonamazon
 ```
 
@@ -316,8 +286,6 @@ A soft cable knit stocking that gives your mantel that cozy, cabin-at-Christmas 
 ✨ Pairs easily with neutral and traditional holiday decor
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #ChristmasStockings #MantelDecor #NeutralChristmas #CozyChristmas #ChristmasDecorIdeas #amazonfinds #founditonamazon
 ```
@@ -337,8 +305,6 @@ Press baby's tiny handprint or footprint into soft, baby-safe clay and make a ke
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #BabysFirstChristmas #ChristmasOrnaments #KeepsakeGift #NewParentGift #NurseryDecor #amazonfinds #founditonamazon
 ```
 
@@ -357,17 +323,15 @@ A gift-ready set of mini Moroccanoil favorites, including the signature hair oil
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #StockingStuffers #HairCare #BeautyGiftSet #GiftIdeasForHer #BeautyFinds #amazonfinds #founditonamazon
 ```
 
-## item_20261119_01 【キャンペーン】MOONET Clear Colored Christmas Ball Ornaments, 25-Pack (2.64 in)
+## item_20261119_01 MOONET Clear Colored Christmas Ball Ornaments, 25-Pack (2.64 in)
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261119_01.jpg
 
 ```
-#ad Sponsored | Clear Christmas Ball Ornaments | Glowing Tree Decor Idea
+Clear Christmas Ball Ornaments | Glowing Tree Decor Idea
 
 Delicate transparent ornaments that catch the twinkle lights and give your tree a soft, glowing look. A 25-piece set in a just-right size, at a price that makes decorating the whole tree easy.
 
@@ -377,17 +341,15 @@ Delicate transparent ornaments that catch the twinkle lights and give your tree 
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #ChristmasTree #ChristmasOrnaments #ChristmasDecorIdeas #HolidayHome #CozyChristmas #amazonfinds #founditonamazon
 ```
 
-## item_20261121_01 【キャンペーン】grace & stella Retinol Under Eye Patches, Purple, 48 Pairs
+## item_20261121_01 grace & stella Retinol Under Eye Patches, Purple, 48 Pairs
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261121_01.jpg
 
 ```
-#ad Sponsored | Retinol Under Eye Patches for Tired Eyes | Self-Care Gift Idea
+Retinol Under Eye Patches for Tired Eyes | Self-Care Gift Idea
 
 Gel under-eye patches with retinol, sea moss and ceramides for tired-looking eyes. Smooth them on before bed for a little self-care ritual and wake up looking brighter and more refreshed.
 
@@ -397,17 +359,15 @@ Gel under-eye patches with retinol, sea moss and ceramides for tired-looking eye
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #UnderEyePatches #SelfCareNight #SkincareRoutine #StockingStuffers #BeautyFinds #amazonfinds #founditonamazon
 ```
 
-## item_20261121_03 【キャンペーン】Bioderma Hydrabio H2O Micellar Water, 3.33 fl oz
+## item_20261121_03 Bioderma Hydrabio H2O Micellar Water, 3.33 fl oz
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261121_03.jpg
 
 ```
-#ad Sponsored | Bioderma Hydrabio Micellar Water | Gentle Makeup Remover for Sensitive Skin
+Bioderma Hydrabio Micellar Water | Gentle Makeup Remover for Sensitive Skin
 
 French micellar water that gently lifts away makeup and daily grime from face and eyes in one easy step, leaving dehydrated, sensitive skin feeling soothed. The handy travel size fits any makeup bag.
 
@@ -417,17 +377,15 @@ French micellar water that gently lifts away makeup and daily grime from face an
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #MicellarWater #SensitiveSkin #SkincareRoutine #MakeupRemover #BeautyFinds #amazonfinds #founditonamazon
 ```
 
-## item_20261121_04 【キャンペーン】Estée Lauder Beautiful Eau de Parfum, 1.0 fl oz Travel Size
+## item_20261121_04 Estée Lauder Beautiful Eau de Parfum, 1.0 fl oz Travel Size
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261121_04.jpg
 
 ```
-#ad Sponsored | Estée Lauder Beautiful Perfume | Timeless Floral Gift for Her
+Estée Lauder Beautiful Perfume | Timeless Floral Gift for Her
 
 A classic floral bouquet of rose, lily, tuberose and orange flower over warm sandalwood and amber. The travel size is a lovely way to gift a timeless signature scent, or to keep in your bag.
 
@@ -437,17 +395,15 @@ A classic floral bouquet of rose, lily, tuberose and orange flower over warm san
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #PerfumeGift #FloralPerfume #GiftIdeasForHer #HolidayGifts #BeautyFinds #amazonfinds #founditonamazon
 ```
 
-## item_20261121_05 【キャンペーン】KIKO Milano 3D Hydra Lipgloss Limited Edition, 44 Disruptive Brown
+## item_20261121_05 KIKO Milano 3D Hydra Lipgloss Limited Edition, 44 Disruptive Brown
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261121_05.jpg
 
 ```
-#ad Sponsored | KIKO Milano 3D Hydra Lip Gloss in Disruptive Brown | Glossy Holiday Lip Idea
+KIKO Milano 3D Hydra Lip Gloss in Disruptive Brown | Glossy Holiday Lip Idea
 
 A high-shine, hydrating lip gloss with passion fruit oil that leaves lips soft, glossy and fuller-looking in one step. The limited-edition bottle with rose gold details makes it a pretty little gift.
 
@@ -457,17 +413,15 @@ A high-shine, hydrating lip gloss with passion fruit oil that leaves lips soft, 
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #LipGloss #HolidayMakeup #KIKOMilano #StockingStuffers #BeautyFinds #amazonfinds #founditonamazon
 ```
 
-## item_20261121_06 【キャンペーン】Hero Cosmetics Mighty Patch Surface Large Pimple Patches, 10 Count
+## item_20261121_06 Hero Cosmetics Mighty Patch Surface Large Pimple Patches, 10 Count
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261121_06.jpg
 
 ```
-#ad Sponsored | Mighty Patch Surface Large Pimple Patches | Simple Breakout Care
+Mighty Patch Surface Large Pimple Patches | Simple Breakout Care
 
 Extra-large hydrocolloid patches for breakouts a small dot can't cover, on cheeks, chin, jawline or body. They stay put and help big blemishes look flatter, with no complicated steps.
 
@@ -477,17 +431,15 @@ Extra-large hydrocolloid patches for breakouts a small dot can't cover, on cheek
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #AcnePatch #SkincareRoutine #SkincareTips #AmazonFinds #BeautyFinds #founditonamazon
 ```
 
-## item_20261121_07 【キャンペーン】Gorilla Grip Plush Chenille Bath Rug, Grey, 36 x 24 in
+## item_20261121_07 Gorilla Grip Plush Chenille Bath Rug, Grey, 36 x 24 in
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261121_07.jpg
 
 ```
-#ad Sponsored | Plush Grey Chenille Bath Rug | Cozy Spa Bathroom Decor Idea
+Plush Grey Chenille Bath Rug | Cozy Spa Bathroom Decor Idea
 
 Nearly an inch of soft, thick chenille, so you step out of the shower onto something warm instead of cold tile. It soaks up water, dries quickly, and the rubber backing is built for repeated machine washing.
 
@@ -497,17 +449,15 @@ Nearly an inch of soft, thick chenille, so you step out of the shower onto somet
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #BathroomDecor #CozyHome #SpaBathroom #HomeDecorIdeas #AmazonHome #amazonfinds #founditonamazon
 ```
 
-## item_20261121_08 【キャンペーン】grace & stella Under Eye Patches Gift Set, 12 Pairs
+## item_20261121_08 grace & stella Under Eye Patches Gift Set, 12 Pairs
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261121_08.jpg
 
 ```
-#ad Sponsored | Under Eye Patches Gift Set | Cute Self-Care Stocking Stuffer
+Under Eye Patches Gift Set | Cute Self-Care Stocking Stuffer
 
 Cooling gel eye patches in gold, blue and pink that help tired, puffy-looking eyes look refreshed and brighter. Vegan and gentle, they turn a few minutes into a relaxing me-time ritual.
 
@@ -516,8 +466,6 @@ Cooling gel eye patches in gold, blue and pink that help tired, puffy-looking ey
 ✨ 12 pairs, an easy stocking stuffer or party favor
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #StockingStuffers #UnderEyePatches #SelfCareGift #GiftIdeasForHer #BeautyFinds #amazonfinds #founditonamazon
 ```
@@ -537,8 +485,6 @@ Shatterproof acrylic snowflakes, icicles and beaded strands that shimmer with an
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #WinterWonderland #ChristmasTree #ChristmasDecorIdeas #ChristmasOrnaments #HolidayHome #amazonfinds #founditonamazon
 ```
 
@@ -556,8 +502,6 @@ A makeup bag that opens completely flat, so every product is in view on the bath
 ✨ Water-resistant, wipe-clean PU leather exterior
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #MakeupOrganization #TravelEssentials #MakeupBag #GiftIdeasForHer #BeautyFinds #amazonfinds #founditonamazon
 ```
@@ -577,8 +521,6 @@ Enjoy your favorite jar candle's scent without a flame: this lamp melts it gentl
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #CandleWarmer #CozyHome #CozyDecor #HomeDecorIdeas #GiftsForHer #amazonfinds #founditonamazon
 ```
 
@@ -596,8 +538,6 @@ A plush, fluffy ivory rug that adds instant softness to a nursery, bedroom or re
 ✨ Non-slip dotted backing with a thick felt base
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #NurseryDecor #NeutralNursery #NurseryInspo #ShagRug #CozyHome #amazonfinds #founditonamazon
 ```
@@ -617,8 +557,6 @@ A sheer white canopy with twinkling lights that turns a bed or reading corner in
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #BedroomDecor #DreamyBedroom #CanopyBed #CozyBedroom #FairyLights #amazonfinds #founditonamazon
 ```
 
@@ -636,8 +574,6 @@ A lifelike spruce wreath with 160 branch tips and 50 warm white LED lights on a 
 ✨ For indoor use or covered outdoor spots like a front door
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #ChristmasWreath #FrontDoorDecor #ChristmasDecor #HolidayPorch #CozyChristmas #amazonfinds #founditonamazon
 ```
@@ -657,8 +593,6 @@ Thirty-six glittery red and gold poinsettia flowers in three sizes that clip rig
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #ChristmasTreeIdeas #ChristmasTreeDecor #RedAndGoldChristmas #ChristmasDecor #HolidayDecor #amazonfinds #founditonamazon
 ```
 
@@ -676,8 +610,6 @@ Five red flameless pillar candles in graduated heights, each with a twinkling st
 ✨ Daily timer; uses 2 AA batteries each (not included)
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #ChristmasMantel #FlamelessCandles #CozyChristmas #ChristmasDecor #HolidayTablescape #amazonfinds #founditonamazon
 ```
@@ -697,8 +629,6 @@ Soft corduroy pillow covers in a deep holiday green with a subtle stripe texture
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #ChristmasLivingRoom #ThrowPillows #CozyHome #ChristmasDecor #WinterDecor #amazonfinds #founditonamazon
 ```
 
@@ -716,8 +646,6 @@ Thymes' best-selling holiday candle in its iconic pine needle glass jar. It fill
 ✨ Made in the USA; cruelty-free
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #ChristmasCandles #CozyChristmas #HostessGift #HolidayDecor #ChristmasGiftIdeas #amazonfinds #founditonamazon
 ```
@@ -737,8 +665,6 @@ A rose-scented soy candle in a carved glass jar with a snowflake design that tur
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #ChristmasGiftsForHer #GiftIdeas #ChristmasCandles #CozyChristmas #HolidayGifts #amazonfinds #founditonamazon
 ```
 
@@ -756,8 +682,6 @@ A big tub of rich ceramide cream that sinks in fast with a soft finish. It's fre
 ✨ Large 500 ml size for babies and adults alike
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #KoreanSkincare #DrySkinCare #WinterSkincare #Moisturizer #BeautyFinds #amazonfinds #founditonamazon
 ```
@@ -777,8 +701,6 @@ A cult-favorite leave-on exfoliant with 2% BHA that skips the scrubbing. Swipe i
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #SkincareRoutine #Exfoliant #SkincareFavorites #GlowingSkin #BeautyFinds #amazonfinds #founditonamazon
 ```
 
@@ -796,8 +718,6 @@ Six individually wrapped shower steamers with essential oils that fizz and relea
 ✨ Individually wrapped, an easy stocking stuffer
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #StockingStuffers #SelfCareGifts #ShowerSteamers #HomeSpa #GiftsForHer #amazonfinds #founditonamazon
 ```
@@ -817,8 +737,6 @@ A cute kit of six travel-size hand, foot, cuticle and lip care products. It's a 
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #StockingStuffers #GiftIdeas #SelfCareGifts #HandCare #BeautyFinds #amazonfinds #founditonamazon
 ```
 
@@ -837,17 +755,15 @@ A lavender spa set packed in a cute reusable mini bathtub, with bath bombs, bubb
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #GiftsForHer #SpaGiftBasket #ChristmasGiftIdeas #SelfCareGifts #HomeSpa #amazonfinds #founditonamazon
 ```
 
-## item_20261125_12 【キャンペーン】Estée Lauder Pleasures Intense Eau de Parfum, 3.4 fl oz
+## item_20261125_12 Estée Lauder Pleasures Intense Eau de Parfum, 3.4 fl oz
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261125_12.jpg
 
 ```
-#ad Sponsored | Estée Lauder Pleasures Intense Perfume | Floral Fragrance Gift for Her
+Estée Lauder Pleasures Intense Perfume | Floral Fragrance Gift for Her
 
 A soft, feminine floral with peony, pink tiger lily and jasmine over warm maple wood and vanilla. It's a classic fragrance that makes a beautiful holiday gift.
 
@@ -857,17 +773,15 @@ A soft, feminine floral with peony, pink tiger lily and jasmine over warm maple 
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #PerfumeGift #GiftsForHer #FloralPerfume #ChristmasGiftIdeas #BeautyFinds #amazonfinds #founditonamazon
 ```
 
-## item_20261125_13 【キャンペーン】Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, Champagne Shimmer
+## item_20261125_13 Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, Champagne Shimmer
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261125_13.jpg
 
 ```
-#ad Sponsored | Julep Champagne Shimmer Eyeshadow Stick | Easy Holiday Eye Makeup
+Julep Champagne Shimmer Eyeshadow Stick | Easy Holiday Eye Makeup
 
 A creamy shadow stick that glides on and sets to a crease-proof shimmer powder. The built-in smudger blends it in seconds, so a glowy holiday eye takes no brushes at all.
 
@@ -877,17 +791,15 @@ A creamy shadow stick that glides on and sets to a crease-proof shimmer powder. 
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #HolidayMakeup #EyeshadowStick #EasyMakeup #MakeupFinds #BeautyFinds #amazonfinds #founditonamazon
 ```
 
-## item_20261127_01 【キャンペーン】grace & stella Lip Butter, Berry
+## item_20261127_01 grace & stella Lip Butter, Berry
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261127_01.jpg
 
 ```
-#ad Sponsored | grace & stella Berry Lip Butter | Overnight Lip Mask & Glossy Tint
+grace & stella Berry Lip Butter | Overnight Lip Mask & Glossy Tint
 
 A berry-scented lip butter with jojoba and shea butter that leaves lips soft and shiny without a sticky feel. Wear it as a glossy pink tint by day or as an overnight lip mask.
 
@@ -897,17 +809,15 @@ A berry-scented lip butter with jojoba and shea butter that leaves lips soft and
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #LipCare #LipMask #StockingStuffers #WinterSkincare #BeautyFinds #amazonfinds #founditonamazon
 ```
 
-## item_20261127_02 【キャンペーン】Clinique Dramatically Different Moisturizing Lotion+, 6.7 fl oz Jumbo
+## item_20261127_02 Clinique Dramatically Different Moisturizing Lotion+, 6.7 fl oz Jumbo
 
 画像: https://hiro202610.github.io/picks/instagram/item_20261127_02.jpg
 
 ```
-#ad Sponsored | Clinique Dramatically Different Moisturizing Lotion | Iconic Daily Moisturizer
+Clinique Dramatically Different Moisturizing Lotion | Iconic Daily Moisturizer
 
 Clinique's iconic silky yellow lotion that sinks in fast and keeps skin soft, smooth and hydrated all day. The jumbo pump bottle is fragrance-free and lasts for months.
 
@@ -916,8 +826,6 @@ Clinique's iconic silky yellow lotion that sinks in fast and keeps skin soft, sm
 ✨ Jumbo 6.7 oz pump bottle
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #Clinique #Moisturizer #SkincareRoutine #WinterSkincare #BeautyFinds #amazonfinds #founditonamazon
 ```
@@ -937,8 +845,6 @@ A coconut-scented spa set with shower gel, bubble bath, body cream, bath oil, ba
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #SpaGiftBasket #GiftsForHer #ChristmasGiftIdeas #SelfCareGifts #HomeSpa #amazonfinds #founditonamazon
 ```
 
@@ -956,8 +862,6 @@ A lightweight vitamin C serum that helps dull, tired-looking skin look brighter 
 ✨ Lightweight; dries down fast under moisturizer
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #VitaminCSerum #GlowingSkin #SkincareRoutine #SkincareFavorites #BeautyFinds #amazonfinds #founditonamazon
 ```
@@ -977,8 +881,6 @@ The viral K-beauty hydrogel mask that turns clear as it melts in overnight. Wake
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #KoreanSkincare #GlassSkin #SheetMask #SelfCareNight #KBeauty #amazonfinds #founditonamazon
 ```
 
@@ -996,8 +898,6 @@ A soft little pink heart pillow that adds a sweet touch to a girl's room or read
 ✨ Cute accent for a kids' room or reading corner
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #GirlsRoomDecor #KidsRoomDecor #PinkRoom #ToddlerRoom #KidsRoomIdeas #amazonfinds #founditonamazon
 ```
@@ -1017,8 +917,6 @@ A light pink throw with Bedsure's soft CloudBubble texture that looks cute drape
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
 
-As an Amazon Associate I earn from qualifying purchases.
-
 #PinkChristmas #ThrowBlanket #CozyHome #ChristmasDecor #GiftsForHer #amazonfinds #founditonamazon
 ```
 
@@ -1036,8 +934,6 @@ NEST's beloved Holiday candle in a gold-etched glass, scented with pomegranate, 
 ✨ Vegan, cruelty-free and made in the USA
 
 🛒 Shop it: tap the link in my bio → The Curated Nest
-
-As an Amazon Associate I earn from qualifying purchases.
 
 #ChristmasCandles #LuxuryGifts #HostessGift #CozyChristmas #ChristmasGiftIdeas #amazonfinds #founditonamazon
 ```
