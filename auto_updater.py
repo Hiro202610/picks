@@ -40,7 +40,7 @@ from pathlib import Path
 
 # ===== 設定 =====
 # アソシエイトのアカウントがない間は空にする（タグなしの通常リンクになる）。再承認されたら新しいIDを入れる
-TRACKING_ID = ""
+TRACKING_ID = "awd25010f-20"
 SITE_URL = "https://hiro202610.github.io/picks/"
 MODEL = "claude-opus-5-5"
 
