@@ -1,5 +1,124 @@
 [
   {
+    "id": "item_20261201_01",
+    "title": "Nativa SPA Black Plum Body Oil, 6.7 oz",
+    "category": "Beauty",
+    "summary": "A Brazilian body oil with quinoa oil and a warm black plum and vanilla scent. Smooth it on damp skin after a shower; it absorbs quickly, helps hydrate dry winter skin and leaves a soft glow.",
+    "points": [
+      "Quinoa oil helps hydrate and soften dry skin",
+      "Black plum and vanilla scent that doubles as a fragrance",
+      "Non-greasy glow; vegan and cruelty-free"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B07GHTJFL5?tag=awd2501-20",
+    "badge": "Winter Glow",
+    "sponsored": true,
+    "campaignEnd": "2026-12-14"
+  },
+  {
+    "id": "item_20261201_02",
+    "title": "L'OCCITANE Almond Shower Oil, 16.9 fl oz",
+    "category": "Beauty",
+    "summary": "L'OCCITANE's fan-favorite shower oil pours as a silky oil and turns into a milky lather. Sweet almond oil and a soft vanilla scent leave skin feeling soft and comforted, and it doubles as a shaving base.",
+    "points": [
+      "Oil-to-milk lather that cleanses without drying",
+      "Sweet almond oil with a cozy vanilla-almond scent",
+      "Also works as a shaving base; vegan"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0GMPB6B4V?tag=awd2501-20",
+    "badge": "Luxe Gift"
+  },
+  {
+    "id": "item_20261201_03",
+    "title": "La Chatelaine Hand Cream Trio Tin Holiday Gift Set, 3 x 1 fl oz",
+    "category": "Beauty",
+    "summary": "Three pretty tins of rich hand cream with 20% organic shea butter, argan oil and vitamin E, scented with fragrances from Grasse, France. A sweet little gift that fits right into a stocking.",
+    "points": [
+      "20% organic shea butter, argan oil and vitamin E",
+      "Three French-perfumed scents in mini tins",
+      "Gift-ready set, an easy stocking stuffer"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B017LJYDO6?tag=awd2501-20",
+    "badge": "Stocking Stuffer"
+  },
+  {
+    "id": "item_20261201_04",
+    "title": "COLLECTIVE HOME Initial Ceramic Jewelry Tray, Letter M",
+    "category": "Cozy Decor",
+    "summary": "A glossy white ceramic trinket dish with a gold-leaf initial, perfect for rings and earrings on a nightstand or vanity. It arrives in a black gift box, ready to give.",
+    "points": [
+      "4.75-inch ceramic dish with a real gold-leaf monogram",
+      "Holds rings, earrings, necklaces and watches",
+      "Comes in a gift-ready black box"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B09RPKGVDW?tag=awd2501-20",
+    "badge": "Personalized Gift"
+  },
+  {
+    "id": "item_20261201_05",
+    "title": "Leopard Print Flannel Fleece Throw Blanket, Brown, 50 x 60 in",
+    "category": "Cozy Decor",
+    "summary": "A super-soft flannel fleece throw with a textured 3D leopard print in warm browns. It's light but cozy, and adds an on-trend touch to a sofa or bed.",
+    "points": [
+      "Ultra-soft microfiber flannel with 3D leopard texture",
+      "Lightweight warmth; anti-pilling and fade resistant",
+      "Machine washable, 50 x 60 inch throw"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B07PBV357P?tag=awd2501-20",
+    "badge": "On-Trend Cozy"
+  },
+  {
+    "id": "item_20261201_06",
+    "title": "Ophanie Round Shag Area Rug, Ivory, 5 ft",
+    "category": "Dreamy Nursery",
+    "summary": "A soft, fluffy round shag rug in ivory with a non-slip back. It adds warmth and a cozy, layered look to a nursery, girl's room or playroom.",
+    "points": [
+      "Plush shag surface with a high-density cushion layer",
+      "Non-slip dotted backing",
+      "5 ft round, great for nurseries and playrooms"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0DPGJYT3R?tag=awd2501-20",
+    "badge": "Soft Neutral"
+  },
+  {
+    "id": "item_20261201_07",
+    "title": "Pink Daisy Flower Pillow, 19.6 in",
+    "category": "Dreamy Nursery",
+    "summary": "A plush pink daisy-shaped pillow with soft faux-fur that brings a pop of color to a girl's room, reading nook or playroom.",
+    "points": [
+      "Soft faux-fur daisy, about 19.6 inches across",
+      "Cute accent for a bed, chair or reading nook",
+      "Machine washable on gentle"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0CFRHZHRK?tag=awd2501-20",
+    "badge": "Sweet Decor"
+  },
+  {
+    "id": "item_20261201_08",
+    "title": "BS-MALL 18-Piece Makeup Brush Set with Case, Champagne",
+    "category": "Beauty",
+    "summary": "An 18-piece champagne brush set with soft synthetic bristles for foundation, powder, blush, eyes and brows. The labeled brushes and travel case make it easy for beginners and a great gift.",
+    "points": [
+      "18 soft synthetic brushes for face, eyes and lips",
+      "Labeled for easy use, beginner friendly",
+      "Comes with a travel case"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B07MH1KHJ2?tag=awd2501-20",
+    "badge": "Gift Idea"
+  },
+  {
+    "id": "item_20261201_09",
+    "title": "Touch Control Table Lamps with USB-C & Outlet, Set of 2, Cream Linen & Gold",
+    "category": "Cozy Decor",
+    "summary": "A pair of cream linen and brushed gold bedside lamps you turn on with a tap. Three brightness levels, built-in USB-A, USB-C and an outlet keep your nightstand tidy, and LED bulbs are included.",
+    "points": [
+      "Touch control with 3 brightness levels",
+      "USB-A, USB-C and AC outlet in the base",
+      "22-inch set of 2; LED bulbs included"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0CHMLQ1G4?tag=awd2501-20",
+    "badge": "Bedroom Upgrade"
+  },
+  {
     "id": "item_20261127_01",
     "title": "grace & stella Lip Butter, Berry",
     "category": "Beauty",
