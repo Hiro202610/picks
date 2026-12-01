@@ -1041,3 +1041,183 @@ As an Amazon Associate I earn from qualifying purchases.
 
 #ChristmasCandles #LuxuryGifts #HostessGift #CozyChristmas #ChristmasGiftIdeas #amazonfinds #founditonamazon
 ```
+
+## item_20261201_01 Nativa SPA Black Plum Body Oil, 6.7 oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261201_01.jpg
+
+```
+Nativa SPA Black Plum Body Oil | Glowy Body Care for Dry Winter Skin
+
+A Brazilian body oil with quinoa oil and a warm black plum and vanilla scent. Smooth it on damp skin after a shower; it absorbs quickly, helps hydrate dry winter skin and leaves a soft glow.
+
+✨ Quinoa oil helps hydrate and soften dry skin
+✨ Black plum and vanilla scent that doubles as a fragrance
+✨ Non-greasy glow; vegan and cruelty-free
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#BodyOil #WinterSkincare #BodyCare #SelfCareNight #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261201_02 L'OCCITANE Almond Shower Oil, 16.9 fl oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261201_02.jpg
+
+```
+L'OCCITANE Almond Shower Oil | Luxe Self-Care Gift Idea
+
+L'OCCITANE's fan-favorite shower oil pours as a silky oil and turns into a milky lather. Sweet almond oil and a soft vanilla scent leave skin feeling soft and comforted, and it doubles as a shaving base.
+
+✨ Oil-to-milk lather that cleanses without drying
+✨ Sweet almond oil with a cozy vanilla-almond scent
+✨ Also works as a shaving base; vegan
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#SelfCareGifts #ShowerRoutine #LuxuryGifts #GiftsForHer #BodyCare #amazonfinds #founditonamazon
+```
+
+## item_20261201_03 La Chatelaine Hand Cream Trio Tin Holiday Gift Set, 3 x 1 fl oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261201_03.jpg
+
+```
+French Hand Cream Gift Set | Pretty Stocking Stuffer for Her
+
+Three pretty tins of rich hand cream with 20% organic shea butter, argan oil and vitamin E, scented with fragrances from Grasse, France. A sweet little gift that fits right into a stocking.
+
+✨ 20% organic shea butter, argan oil and vitamin E
+✨ Three French-perfumed scents in mini tins
+✨ Gift-ready set, an easy stocking stuffer
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#StockingStuffers #HandCream #GiftsForHer #ChristmasGiftIdeas #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261201_04 COLLECTIVE HOME Initial Ceramic Jewelry Tray, Letter M
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261201_04.jpg
+
+```
+Initial Jewelry Dish | Personalized Christmas Gift Idea for Her
+
+A glossy white ceramic trinket dish with a gold-leaf initial, perfect for rings and earrings on a nightstand or vanity. It arrives in a black gift box, ready to give.
+
+✨ 4.75-inch ceramic dish with a real gold-leaf monogram
+✨ Holds rings, earrings, necklaces and watches
+✨ Comes in a gift-ready black box
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#PersonalizedGifts #GiftsForHer #JewelryDish #ChristmasGiftIdeas #VanityDecor #amazonfinds #founditonamazon
+```
+
+## item_20261201_05 Leopard Print Flannel Fleece Throw Blanket, Brown, 50 x 60 in
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261201_05.jpg
+
+```
+Leopard Print Throw Blanket | Cozy Trendy Living Room Decor
+
+A super-soft flannel fleece throw with a textured 3D leopard print in warm browns. It's light but cozy, and adds an on-trend touch to a sofa or bed.
+
+✨ Ultra-soft microfiber flannel with 3D leopard texture
+✨ Lightweight warmth; anti-pilling and fade resistant
+✨ Machine washable, 50 x 60 inch throw
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#LeopardPrint #ThrowBlanket #CozyHome #LivingRoomDecor #WinterDecor #amazonfinds #founditonamazon
+```
+
+## item_20261201_06 Ophanie Round Shag Area Rug, Ivory, 5 ft
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261201_06.jpg
+
+```
+Round Ivory Shag Rug | Soft Neutral Nursery Decor Idea
+
+A soft, fluffy round shag rug in ivory with a non-slip back. It adds warmth and a cozy, layered look to a nursery, girl's room or playroom.
+
+✨ Plush shag surface with a high-density cushion layer
+✨ Non-slip dotted backing
+✨ 5 ft round, great for nurseries and playrooms
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#NurseryDecor #NeutralNursery #NurseryIdeas #KidsRoomDecor #BabyRoom #amazonfinds #founditonamazon
+```
+
+## item_20261201_07 Pink Daisy Flower Pillow, 19.6 in
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261201_07.jpg
+
+```
+Pink Daisy Pillow | Cute Girls Room & Reading Nook Decor
+
+A plush pink daisy-shaped pillow with soft faux-fur that brings a pop of color to a girl's room, reading nook or playroom.
+
+✨ Soft faux-fur daisy, about 19.6 inches across
+✨ Cute accent for a bed, chair or reading nook
+✨ Machine washable on gentle
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#GirlsRoomDecor #KidsRoomDecor #ReadingNook #PinkRoom #KidsRoomIdeas #amazonfinds #founditonamazon
+```
+
+## item_20261201_08 BS-MALL 18-Piece Makeup Brush Set with Case, Champagne
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261201_08.jpg
+
+```
+Champagne Makeup Brush Set | Pretty Beauty Gift Idea
+
+An 18-piece champagne brush set with soft synthetic bristles for foundation, powder, blush, eyes and brows. The labeled brushes and travel case make it easy for beginners and a great gift.
+
+✨ 18 soft synthetic brushes for face, eyes and lips
+✨ Labeled for easy use, beginner friendly
+✨ Comes with a travel case
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#MakeupBrushes #BeautyGifts #MakeupFinds #GiftsForHer #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261201_09 Touch Control Table Lamps with USB-C & Outlet, Set of 2, Cream Linen & Gold
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261201_09.jpg
+
+```
+Cream and Gold Touch Bedside Lamps | Cozy Bedroom Decor Ideas
+
+A pair of cream linen and brushed gold bedside lamps you turn on with a tap. Three brightness levels, built-in USB-A, USB-C and an outlet keep your nightstand tidy, and LED bulbs are included.
+
+✨ Touch control with 3 brightness levels
+✨ USB-A, USB-C and AC outlet in the base
+✨ 22-inch set of 2; LED bulbs included
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#BedroomDecor #CozyBedroom #BedsideLamp #HomeDecorIdeas #NeutralDecor #amazonfinds #founditonamazon
+```
