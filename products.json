@@ -1,5 +1,70 @@
 [
   {
+    "id": "item_20261205_01",
+    "title": "UpNature Calm Essential Oil Roll-On",
+    "category": "Beauty",
+    "summary": "A pre-diluted essential oil roll-on with a soft, calming scent. Swipe it on your wrists or behind your ears for a cozy little self-care moment, at home or on the go.",
+    "points": [
+      "Calm essential oil blend, pre-diluted with MCT oil",
+      "Roll on wrists, temples or behind the ears",
+      "Pocket-size, an easy stocking stuffer"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B07JDWTDPB?tag=awd25010f-20",
+    "badge": "Stocking Stuffer"
+  },
+  {
+    "id": "item_20261205_02",
+    "title": "SpaLife Stocking Stuffer Korean Sheet Mask Set, 12 Pack",
+    "category": "Beauty",
+    "summary": "Twelve Korean sheet masks in four festive varieties: jojoba to hydrate, egg yolk to smooth, peppermint to refresh and vanilla to clarify. Perfect for stocking stuffers, coworker gifts or a spa night with friends.",
+    "points": [
+      "4 varieties: jojoba, egg yolk, peppermint and vanilla",
+      "12 individually wrapped Christmas-themed masks",
+      "Great for stockings, coworker gifts and spa party favors"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B07W6QV3RG?tag=awd25010f-20",
+    "badge": "Stocking Stuffer"
+  },
+  {
+    "id": "item_20261205_03",
+    "title": "USDA Organic Vanilla Lip Scrub, 0.7 oz",
+    "category": "Beauty",
+    "summary": "A sweet vanilla sugar lip scrub made in the USA with certified organic ingredients. It gently buffs away dry flakes and leaves lips soft and smooth, perfect before your favorite balm.",
+    "points": [
+      "USDA organic sugar scrub with nourishing oils",
+      "Gently polishes dry, flaky lips",
+      "Made in the USA; a sweet stocking stuffer"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B06XC61Y2B?tag=awd25010f-20",
+    "badge": "Stocking Stuffer"
+  },
+  {
+    "id": "item_20261205_04",
+    "title": "Love Lori Moisturizing Silicone Gel Socks",
+    "category": "Beauty",
+    "summary": "Reusable gel-lined socks infused with vitamin E, jojoba, olive and rose oils. Slip them on for 20 minutes or overnight for soft, smooth-feeling feet, an easy at-home spa night.",
+    "points": [
+      "Gel lining with vitamin E, jojoba, olive and rose oil",
+      "Softer, smoother-feeling feet in about 20 minutes",
+      "Reusable; fits US women's sizes 9 to 11"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0B3SHRZK7?tag=awd25010f-20",
+    "badge": "Gift for Her"
+  },
+  {
+    "id": "item_20261205_05",
+    "title": "Urban Villa Christmas Check Cotton Napkins, 20 x 20 in, Set of 12",
+    "category": "Cozy Decor",
+    "summary": "Soft 100% cotton dinner napkins in a festive Christmas check that dress up your holiday table in seconds. They're pre-washed, machine washable and reusable year after year.",
+    "points": [
+      "100% cotton, 20 x 20 inch, set of 12",
+      "Festive Christmas check pattern",
+      "Pre-washed and machine washable, minimal shrinkage"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B07YPY51LY?tag=awd25010f-20",
+    "badge": "Holiday Table"
+  },
+  {
     "id": "item_20261201_01",
     "title": "Nativa SPA Black Plum Body Oil, 6.7 oz",
     "category": "Beauty",
