@@ -1221,3 +1221,103 @@ As an Amazon Associate I earn from qualifying purchases.
 
 #BedroomDecor #CozyBedroom #BedsideLamp #HomeDecorIdeas #NeutralDecor #amazonfinds #founditonamazon
 ```
+
+## item_20261205_01 UpNature Calm Essential Oil Roll-On
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261205_01.jpg
+
+```
+Calm Essential Oil Roll-On | Self-Care Stocking Stuffer for Her
+
+A pre-diluted essential oil roll-on with a soft, calming scent. Swipe it on your wrists or behind your ears for a cozy little self-care moment, at home or on the go.
+
+✨ Calm essential oil blend, pre-diluted with MCT oil
+✨ Roll on wrists, temples or behind the ears
+✨ Pocket-size, an easy stocking stuffer
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#StockingStuffers #SelfCareGifts #Aromatherapy #GiftsForHer #SelfCareNight #amazonfinds #founditonamazon
+```
+
+## item_20261205_02 SpaLife Stocking Stuffer Korean Sheet Mask Set, 12 Pack
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261205_02.jpg
+
+```
+Christmas Sheet Mask Set | Cute Beauty Stocking Stuffers for Women
+
+Twelve Korean sheet masks in four festive varieties: jojoba to hydrate, egg yolk to smooth, peppermint to refresh and vanilla to clarify. Perfect for stocking stuffers, coworker gifts or a spa night with friends.
+
+✨ 4 varieties: jojoba, egg yolk, peppermint and vanilla
+✨ 12 individually wrapped Christmas-themed masks
+✨ Great for stockings, coworker gifts and spa party favors
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#StockingStuffers #SheetMask #KoreanSkincare #ChristmasGiftIdeas #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261205_03 USDA Organic Vanilla Lip Scrub, 0.7 oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261205_03.jpg
+
+```
+Organic Vanilla Lip Scrub | Easy Stocking Stuffer for Soft Lips
+
+A sweet vanilla sugar lip scrub made in the USA with certified organic ingredients. It gently buffs away dry flakes and leaves lips soft and smooth, perfect before your favorite balm.
+
+✨ USDA organic sugar scrub with nourishing oils
+✨ Gently polishes dry, flaky lips
+✨ Made in the USA; a sweet stocking stuffer
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#LipScrub #LipCare #StockingStuffers #WinterSkincare #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261205_04 Love Lori Moisturizing Silicone Gel Socks
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261205_04.jpg
+
+```
+Moisturizing Gel Socks | At-Home Spa Gift for Her
+
+Reusable gel-lined socks infused with vitamin E, jojoba, olive and rose oils. Slip them on for 20 minutes or overnight for soft, smooth-feeling feet, an easy at-home spa night.
+
+✨ Gel lining with vitamin E, jojoba, olive and rose oil
+✨ Softer, smoother-feeling feet in about 20 minutes
+✨ Reusable; fits US women's sizes 9 to 11
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#GiftsForHer #SelfCareGifts #HomeSpa #StockingStuffers #FootCare #amazonfinds #founditonamazon
+```
+
+## item_20261205_05 Urban Villa Christmas Check Cotton Napkins, 20 x 20 in, Set of 12
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261205_05.jpg
+
+```
+Christmas Cloth Napkins | Easy Holiday Table Setting Ideas
+
+Soft 100% cotton dinner napkins in a festive Christmas check that dress up your holiday table in seconds. They're pre-washed, machine washable and reusable year after year.
+
+✨ 100% cotton, 20 x 20 inch, set of 12
+✨ Festive Christmas check pattern
+✨ Pre-washed and machine washable, minimal shrinkage
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#ChristmasTable #HolidayTablescape #ChristmasDinner #ChristmasDecor #TableSetting #amazonfinds #founditonamazon
+```
