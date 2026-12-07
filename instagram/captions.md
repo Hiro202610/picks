@@ -1321,3 +1321,243 @@ As an Amazon Associate I earn from qualifying purchases.
 
 #ChristmasTable #HolidayTablescape #ChristmasDinner #ChristmasDecor #TableSetting #amazonfinds #founditonamazon
 ```
+
+## item_20261207_01 Kitsch Stainless Steel Gua Sha Facial Tool, Silver
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_01.jpg
+
+```
+Stainless Steel Gua Sha | Cooling Facial Massage Self-Care Gift
+
+A sleek stainless steel gua sha that feels cool on the skin straight from the fridge. Glide it along your face with your favorite oil for a relaxing massage and a refreshed, less puffy look.
+
+✨ Rust-resistant stainless steel, easy to wipe clean
+✨ Stays cool for a refreshing facial massage
+✨ Sleek design, a pretty self-care stocking stuffer
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#GuaSha #SelfCareNight #SkincareRoutine #StockingStuffers #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261207_02 Bedsure Satin Pillowcases, Beige, Standard, Set of 2
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_02.jpg
+
+```
+Satin Pillowcase Set | Easy Beauty Sleep Upgrade for Hair and Skin
+
+Silky satin pillowcases with a smooth, low-friction surface that's gentle on hair and skin, so you wake up with fewer tangles and creases. The soft beige color looks elegant on any bed.
+
+✨ Smooth satin that's gentle on hair and skin
+✨ Envelope closure keeps pillows in place
+✨ Set of 2 standard 20 x 26 inch cases
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#SatinPillowcase #BeautySleep #HairCare #GiftsForHer #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261207_03 RORIANO Rustic Touch Table Lamps with USB, Retro White, Set of 2
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_03.jpg
+
+```
+Vintage White Bedside Lamps | Cozy Cottage Bedroom Decor
+
+A pair of vintage washed-white lamps with leaf details and white glass shades that give a bedroom a soft, cottage-style glow. Tap to dim through three levels, with two USB ports built into the base.
+
+✨ Vintage washed-white finish with leaf details
+✨ Touch dimming with 3 brightness levels
+✨ 2 USB ports; LED bulbs included
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#CottageDecor #BedroomDecor #VintageDecor #CozyBedroom #HomeDecorIdeas #amazonfinds #founditonamazon
+```
+
+## item_20261207_04 UGG Adalee Faux Fur Throw Blanket, Grey, 50 x 70 in
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_04.jpg
+
+```
+UGG Faux Fur Throw Blanket | Luxe Cozy Christmas Gift Idea
+
+A plush, double-sided faux fur throw from UGG with a wavy sculpted texture in seal grey. It's oversized for curling up on the sofa and makes a luxe holiday or housewarming gift.
+
+✨ Double-sided sculpted faux fur, plush on both sides
+✨ Oversized 50 x 70 inches
+✨ OEKO-TEX STANDARD 100 certified
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#CozyHome #ThrowBlanket #ChristmasGiftIdeas #LivingRoomDecor #WinterDecor #amazonfinds #founditonamazon
+```
+
+## item_20261207_05 Organic Bath Bomb Gift Set, 6 Pack
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_05.jpg
+
+```
+Organic Bath Bomb Gift Set | Relaxing Spa Gift for Her
+
+Six handmade bath bombs made in the USA with essential oils, shea butter, cocoa butter and epsom salt. They're dye-free, won't stain the tub and come individually wrapped, ready to gift.
+
+✨ Handmade in small batches in the USA
+✨ Essential oils, shea and cocoa butter; dye-free
+✨ 6 individually wrapped bath bombs
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#BathBombs #SpaGifts #SelfCareGifts #GiftsForHer #HomeSpa #amazonfinds #founditonamazon
+```
+
+## item_20261207_06 TULA 24-7 Hydrating Day & Night Cream, 1.5 oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_06.jpg
+
+```
+TULA 24-7 Moisturizer | Hydrating Day and Night Cream for Glowy Skin
+
+A gentle day-and-night moisturizer with prebiotic extracts, watermelon, blueberry, squalane and peptides. It keeps skin soft, hydrated and glowy, even for sensitive skin.
+
+✨ Prebiotic extracts, watermelon and blueberry
+✨ Squalane, collagen and peptides for soft, hydrated skin
+✨ For AM and PM, all skin types
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#Moisturizer #SkincareRoutine #GlowingSkin #WinterSkincare #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261207_07 Sweet Almond Christmas Spa Gift Basket for Women
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_07.jpg
+
+```
+Almond Spa Gift Basket for Women | Cozy Christmas Gift Idea
+
+A big honey-almond spa basket with shower gel, bubble bath, body cream, bath bomb, bath salt, a reed diffuser, waffle slippers and more, all in a reusable woven basket. It arrives gift-ready with a note card.
+
+✨ Bath and body set with slippers and a reed diffuser
+✨ Warm, sweet honey-almond scent with shea butter
+✨ Reusable woven basket and gift note card
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#SpaGiftBasket #GiftsForHer #ChristmasGiftIdeas #SelfCareGifts #HomeSpa #amazonfinds #founditonamazon
+```
+
+## item_20261207_08 COSRX 23% Pure Vitamin C Serum with Vitamin E & Glutathione, 0.7 oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_08.jpg
+
+```
+COSRX 23% Vitamin C Serum | K-Beauty Glow Serum for Radiant Skin
+
+A lightweight, non-sticky vitamin C serum with 23% pure vitamin C, vitamin E and glutathione for a brighter, more radiant, even-looking glow. The upgraded formula no longer has the old vitamin C scent.
+
+✨ 23% pure vitamin C with vitamin E and glutathione
+✨ Lightweight, non-sticky hydrating finish
+✨ Upgraded formula without the vitamin C scent
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#VitaminCSerum #KoreanSkincare #COSRX #GlowingSkin #KBeauty #amazonfinds #founditonamazon
+```
+
+## item_20261207_09 TULA The Cult Classic Gentle Face Cleanser, 12.34 oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_09.jpg
+
+```
+TULA Cult Classic Cleanser | Gentle Face Wash for Soft Clean Skin
+
+TULA's cult-favorite gel cleanser with prebiotic extracts, turmeric, white tea and blueberry. It removes makeup, dirt and oil without leaving skin feeling tight or dry.
+
+✨ Gentle, pH-balanced gel cleanser
+✨ Prebiotic extracts, turmeric, white tea and blueberry
+✨ Big 12.34 oz size for AM and PM
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#FaceWash #SkincareRoutine #SkincareFavorites #CleanBeauty #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261207_10 Estée Lauder Advanced Night Repair Serum, 1 fl oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_10.jpg
+
+```
+Estée Lauder Advanced Night Repair Serum | Luxe Skincare Gift Idea
+
+Estée Lauder's iconic #1 night serum with peptides and hyaluronic acid. Smooth it on before bed and wake up to skin that looks smoother, more radiant and well hydrated.
+
+✨ Iconic night serum with peptides and hyaluronic acid
+✨ Skin looks smoother, more radiant and hydrated
+✨ No synthetic fragrance, parabens or mineral oil
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#LuxurySkincare #NightSkincare #SkincareRoutine #GiftsForHer #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261207_11 XUANGUO Cotton Rope Laundry Hamper, Pink
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_11.jpg
+
+```
+Pink Rope Laundry Hamper | Cute Nursery Storage Idea
+
+A tall, soft cotton rope hamper in sweet pink with sturdy handles. Use it for laundry, blankets or toys to keep a nursery or girl's room tidy and pretty.
+
+✨ 15 x 18 inch tall rope basket with handles
+✨ Soft coiled cotton rope with no sharp edges
+✨ For laundry, blankets, toys or towels
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#NurseryStorage #NurseryDecor #BabyGirlNursery #NurseryIdeas #KidsRoomDecor #amazonfinds #founditonamazon
+```
+
+## item_20261207_12 Bleu La La Cotton Knit Baby Blanket, Sheep Khaki, 36 x 32 in
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261207_12.jpg
+
+```
+Sheep Knit Baby Blanket | Sweet Neutral Baby Shower Gift
+
+A soft, breathable cotton knit baby blanket with a sweet sheep pattern in neutral khaki. It arrives wrapped with a ribbon, a lovely baby shower or first-Christmas gift.
+
+✨ 100% OEKO-TEX certified cotton knit
+✨ Gender-neutral sheep design, 36 x 32 inches
+✨ Gift-wrapped with a ribbon
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#BabyShowerGift #NeutralNursery #BabyGifts #NurseryDecor #NewbornGift #amazonfinds #founditonamazon
+```
