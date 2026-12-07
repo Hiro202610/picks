@@ -1,5 +1,161 @@
 [
   {
+    "id": "item_20261207_01",
+    "title": "Kitsch Stainless Steel Gua Sha Facial Tool, Silver",
+    "category": "Beauty",
+    "summary": "A sleek stainless steel gua sha that feels cool on the skin straight from the fridge. Glide it along your face with your favorite oil for a relaxing massage and a refreshed, less puffy look.",
+    "points": [
+      "Rust-resistant stainless steel, easy to wipe clean",
+      "Stays cool for a refreshing facial massage",
+      "Sleek design, a pretty self-care stocking stuffer"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B09RQ9GLDJ?tag=awd25010f-20",
+    "badge": "Self-Care Pick"
+  },
+  {
+    "id": "item_20261207_02",
+    "title": "Bedsure Satin Pillowcases, Beige, Standard, Set of 2",
+    "category": "Beauty",
+    "summary": "Silky satin pillowcases with a smooth, low-friction surface that's gentle on hair and skin, so you wake up with fewer tangles and creases. The soft beige color looks elegant on any bed.",
+    "points": [
+      "Smooth satin that's gentle on hair and skin",
+      "Envelope closure keeps pillows in place",
+      "Set of 2 standard 20 x 26 inch cases"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B085ZZT4NG?tag=awd25010f-20",
+    "badge": "Beauty Sleep"
+  },
+  {
+    "id": "item_20261207_03",
+    "title": "RORIANO Rustic Touch Table Lamps with USB, Retro White, Set of 2",
+    "category": "Cozy Decor",
+    "summary": "A pair of vintage washed-white lamps with leaf details and white glass shades that give a bedroom a soft, cottage-style glow. Tap to dim through three levels, with two USB ports built into the base.",
+    "points": [
+      "Vintage washed-white finish with leaf details",
+      "Touch dimming with 3 brightness levels",
+      "2 USB ports; LED bulbs included"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0DY3Z3JZR?tag=awd25010f-20",
+    "badge": "Cottage Charm"
+  },
+  {
+    "id": "item_20261207_04",
+    "title": "UGG Adalee Faux Fur Throw Blanket, Grey, 50 x 70 in",
+    "category": "Cozy Decor",
+    "summary": "A plush, double-sided faux fur throw from UGG with a wavy sculpted texture in seal grey. It's oversized for curling up on the sofa and makes a luxe holiday or housewarming gift.",
+    "points": [
+      "Double-sided sculpted faux fur, plush on both sides",
+      "Oversized 50 x 70 inches",
+      "OEKO-TEX STANDARD 100 certified"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B08KTS4KDT?tag=awd25010f-20",
+    "badge": "Luxe Gift"
+  },
+  {
+    "id": "item_20261207_05",
+    "title": "Organic Bath Bomb Gift Set, 6 Pack",
+    "category": "Beauty",
+    "summary": "Six handmade bath bombs made in the USA with essential oils, shea butter, cocoa butter and epsom salt. They're dye-free, won't stain the tub and come individually wrapped, ready to gift.",
+    "points": [
+      "Handmade in small batches in the USA",
+      "Essential oils, shea and cocoa butter; dye-free",
+      "6 individually wrapped bath bombs"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B00W2EH98I?tag=awd25010f-20",
+    "badge": "Gift for Her"
+  },
+  {
+    "id": "item_20261207_06",
+    "title": "TULA 24-7 Hydrating Day & Night Cream, 1.5 oz",
+    "category": "Beauty",
+    "summary": "A gentle day-and-night moisturizer with prebiotic extracts, watermelon, blueberry, squalane and peptides. It keeps skin soft, hydrated and glowy, even for sensitive skin.",
+    "points": [
+      "Prebiotic extracts, watermelon and blueberry",
+      "Squalane, collagen and peptides for soft, hydrated skin",
+      "For AM and PM, all skin types"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B07XCYBCCN?tag=awd25010f-20",
+    "badge": "Glow Pick"
+  },
+  {
+    "id": "item_20261207_07",
+    "title": "Sweet Almond Christmas Spa Gift Basket for Women",
+    "category": "Beauty",
+    "summary": "A big honey-almond spa basket with shower gel, bubble bath, body cream, bath bomb, bath salt, a reed diffuser, waffle slippers and more, all in a reusable woven basket. It arrives gift-ready with a note card.",
+    "points": [
+      "Bath and body set with slippers and a reed diffuser",
+      "Warm, sweet honey-almond scent with shea butter",
+      "Reusable woven basket and gift note card"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B098NKFKF6?tag=awd25010f-20",
+    "badge": "Gift Idea"
+  },
+  {
+    "id": "item_20261207_08",
+    "title": "COSRX 23% Pure Vitamin C Serum with Vitamin E & Glutathione, 0.7 oz",
+    "category": "Beauty",
+    "summary": "A lightweight, non-sticky vitamin C serum with 23% pure vitamin C, vitamin E and glutathione for a brighter, more radiant, even-looking glow. The upgraded formula no longer has the old vitamin C scent.",
+    "points": [
+      "23% pure vitamin C with vitamin E and glutathione",
+      "Lightweight, non-sticky hydrating finish",
+      "Upgraded formula without the vitamin C scent"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0FWQGLTQV?tag=awd25010f-20",
+    "badge": "K-Beauty Pick"
+  },
+  {
+    "id": "item_20261207_09",
+    "title": "TULA The Cult Classic Gentle Face Cleanser, 12.34 oz",
+    "category": "Beauty",
+    "summary": "TULA's cult-favorite gel cleanser with prebiotic extracts, turmeric, white tea and blueberry. It removes makeup, dirt and oil without leaving skin feeling tight or dry.",
+    "points": [
+      "Gentle, pH-balanced gel cleanser",
+      "Prebiotic extracts, turmeric, white tea and blueberry",
+      "Big 12.34 oz size for AM and PM"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0C4M1TYFC?tag=awd25010f-20",
+    "badge": "Cult Favorite"
+  },
+  {
+    "id": "item_20261207_10",
+    "title": "Estée Lauder Advanced Night Repair Serum, 1 fl oz",
+    "category": "Beauty",
+    "summary": "Estée Lauder's iconic #1 night serum with peptides and hyaluronic acid. Smooth it on before bed and wake up to skin that looks smoother, more radiant and well hydrated.",
+    "points": [
+      "Iconic night serum with peptides and hyaluronic acid",
+      "Skin looks smoother, more radiant and hydrated",
+      "No synthetic fragrance, parabens or mineral oil"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B08DH979F7?tag=awd25010f-20",
+    "badge": "Luxe Gift"
+  },
+  {
+    "id": "item_20261207_11",
+    "title": "XUANGUO Cotton Rope Laundry Hamper, Pink",
+    "category": "Dreamy Nursery",
+    "summary": "A tall, soft cotton rope hamper in sweet pink with sturdy handles. Use it for laundry, blankets or toys to keep a nursery or girl's room tidy and pretty.",
+    "points": [
+      "15 x 18 inch tall rope basket with handles",
+      "Soft coiled cotton rope with no sharp edges",
+      "For laundry, blankets, toys or towels"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0BYZ3N5JR?tag=awd25010f-20",
+    "badge": "Tidy Nursery"
+  },
+  {
+    "id": "item_20261207_12",
+    "title": "Bleu La La Cotton Knit Baby Blanket, Sheep Khaki, 36 x 32 in",
+    "category": "Dreamy Nursery",
+    "summary": "A soft, breathable cotton knit baby blanket with a sweet sheep pattern in neutral khaki. It arrives wrapped with a ribbon, a lovely baby shower or first-Christmas gift.",
+    "points": [
+      "100% OEKO-TEX certified cotton knit",
+      "Gender-neutral sheep design, 36 x 32 inches",
+      "Gift-wrapped with a ribbon"
+    ],
+    "affiliateUrl": "https://www.amazon.com/dp/B0BQ27VGHN?tag=awd25010f-20",
+    "badge": "Baby Gift"
+  },
+  {
     "id": "item_20261205_01",
     "title": "UpNature Calm Essential Oil Roll-On",
     "category": "Beauty",
