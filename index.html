@@ -370,10 +370,16 @@
         // Show the bar only while no other Amazon button (and not the footer disclosure) is on screen.
         const targets = [...document.querySelectorAll("#featured .btn-cta"), document.querySelector("footer")];
         const visible = new Set();
+        // A button counts as "on screen" only when at least half of it shows (a button just touching
+        // the bottom edge doesn't count); the footer counts as soon as any of it shows.
         const io = new IntersectionObserver((entries) => {
-          entries.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)));
+          entries.forEach((e) => {
+            const need = e.target.tagName === "FOOTER" ? 0 : 0.5;
+            const seen = e.isIntersecting && e.intersectionRatio > need;
+            seen ? visible.add(e.target) : visible.delete(e.target);
+          });
           bar.classList.toggle("show", visible.size === 0);
-        });
+        }, { threshold: [0, 0.01, 0.5, 0.51, 1] });
         targets.forEach((t) => io.observe(t));
       }
 
