@@ -133,6 +133,30 @@
     .btn .arrow { transition: transform .2s ease; }
     .btn:hover .arrow { transform: translateX(3px); }
 
+    /* Big call-to-action button (product pages): easy to tap with a thumb */
+    .btn-cta {
+      width: 100%; min-height: 56px; padding: 16px 24px;
+      background: var(--accent-dark); font-size: 1.08rem; font-weight: 600; letter-spacing: 0.02em;
+      box-shadow: 0 10px 22px -10px rgba(138,100,67,.75);
+    }
+    .btn-cta:hover, .btn-cta:focus-visible { background: var(--ink); }
+    .cta-note { font-size: 0.78rem; color: var(--muted); text-align: center; margin-top: 8px; }
+    .featured-media { display: flex; flex-direction: column; }
+    .featured-media .btn-cta { margin-top: 14px; }
+
+    /* Sticky button bar on phones (product pages only) */
+    .sticky-cta {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: none;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(253,251,247,.97); border-top: 1px solid var(--line);
+      box-shadow: 0 -8px 24px -12px rgba(90,64,40,.25);
+      transform: translateY(110%); transition: transform .25s ease;
+    }
+    .sticky-cta.show { transform: none; }
+    .sticky-cta .btn-cta { box-shadow: none; }
+    body.is-detail .hero { display: none; }
+    body.is-detail #featured { padding-top: 24px; }
+
     /* Points */
     .points { list-style: none; display: grid; gap: 8px; margin: 16px 0 22px; }
     .points li { display: flex; gap: 10px; font-size: 0.95rem; color: var(--ink); font-weight: 300; }
@@ -208,6 +232,8 @@
       .featured-body { padding: 14px 6px 8px; }
       .featured-body .btn { width: 100%; }
       .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+      body.has-sticky .sticky-cta { display: block; }
+      body.has-sticky footer { padding-bottom: 110px; }
     }
     @media (max-width: 560px) {
       .header-inner { flex-direction: column; padding: 18px 0 14px; gap: 4px; }
@@ -277,6 +303,8 @@
     </div>
   </footer>
 
+  <div id="sticky-cta" class="sticky-cta"></div>
+
   <script>
     (function () {
       "use strict";
@@ -326,9 +354,28 @@
           ? '<ul class="points">' + p.points.map((pt) => "<li>" + esc(pt) + "</li>").join("") + "</ul>"
           : "";
 
-      const button = (p) =>
-        '<a class="btn" href="' + esc(safeUrl(p.affiliateUrl)) + '" target="_blank" rel="nofollow sponsored noopener">' +
-          'Check Price on Amazon <span class="arrow" aria-hidden="true">→</span></a>';
+      const button = (p, extraClass, label) =>
+        '<a class="btn' + (extraClass ? " " + extraClass : "") + '" href="' + esc(safeUrl(p.affiliateUrl)) + '" target="_blank" rel="nofollow sponsored noopener">' +
+          (label || "Check Price on Amazon") + ' <span class="arrow" aria-hidden="true">→</span></a>';
+
+      // Product pages: a big button under the photo, one after the details, and a sticky bar on phones.
+      const CTA_LABEL = "See Today's Price on Amazon";
+      const cta = (p) => button(p, "btn-cta", CTA_LABEL);
+
+      function setupStickyCta(p) {
+        const bar = document.getElementById("sticky-cta");
+        bar.innerHTML = cta(p);
+        document.body.classList.add("has-sticky");
+        if (!("IntersectionObserver" in window)) { bar.classList.add("show"); return; }
+        // Show the bar only while no other Amazon button (and not the footer disclosure) is on screen.
+        const targets = [...document.querySelectorAll("#featured .btn-cta"), document.querySelector("footer")];
+        const visible = new Set();
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)));
+          bar.classList.toggle("show", visible.size === 0);
+        });
+        targets.forEach((t) => io.observe(t));
+      }
 
       const detailLink = (p) => "?id=" + encodeURIComponent(p.id);
 
@@ -341,14 +388,18 @@
         const el = document.getElementById("featured");
         el.innerHTML =
           '<article class="featured-card">' +
-            visual(p, true) +
+            '<div class="featured-media">' +
+              visual(p, true) +
+              cta(p) +
+              '<p class="cta-note">Opens Amazon.com in a new tab</p>' +
+            "</div>" +
             '<div class="featured-body">' +
               '<span class="featured-label">Featured Pick</span>' +
               "<h2>" + esc(p.title) + "</h2>" +
               category(p) +
               '<p class="summary">' + esc(p.summary) + "</p>" +
               points(p) +
-              button(p) +
+              cta(p) +
               '<p class="fine">Opens Amazon.com in a new tab. Price and availability may vary. Photo is a styled illustration; see Amazon for actual product images.</p>' +
             "</div>" +
           "</article>";
@@ -394,7 +445,9 @@
         const featured = id ? products.find((p) => String(p.id) === id) : null;
 
         if (featured) {
+          document.body.classList.add("is-detail");
           renderFeatured(featured);
+          setupStickyCta(featured);
           document.getElementById("list-title").textContent = "More Popular Picks";
           document.title = featured.title + " — The Curated Nest";
           renderGrid(products.filter((p) => p !== featured));
