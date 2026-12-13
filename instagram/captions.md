@@ -1561,3 +1561,183 @@ As an Amazon Associate I earn from qualifying purchases.
 
 #BabyShowerGift #NeutralNursery #BabyGifts #NurseryDecor #NewbornGift #amazonfinds #founditonamazon
 ```
+
+## item_20261213_01 L'Occitane Shea Butter Hand Cream, 5.1 fl oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261213_01.jpg
+
+```
+L'Occitane Shea Butter Hand Cream | Luxe Winter Gift for Her
+
+L'Occitane's classic hand cream with 20% organic shea butter. It's rich and cushiony yet sinks in fast with no greasy feel, leaving dry winter hands looking and feeling soft.
+
+✨ 20% organic shea butter, vegan formula
+✨ Rich texture that absorbs quickly, non-greasy
+✨ Generous 5.1 oz size for desk, bag or bedside
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#HandCream #WinterSkincare #GiftsForHer #LOccitane #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261213_02 LEVOIT Classic 160 Top-Fill Cool Mist Humidifier, 2.5 L, White
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261213_02.jpg
+
+```
+Quiet Top-Fill Humidifier | Nursery Essentials for Dry Winter Air
+
+A quiet cool mist humidifier with an easy top-fill tank. It adds moisture to dry winter air for up to 25 hours on low, runs as softly as 25 dB with the lights off, and shuts off by itself when the tank runs empty.
+
+✨ 2.5 L tank runs up to 25 hours on low
+✨ Top-fill design and wide opening for easy cleaning
+✨ Whisper-quiet 25 dB, lights-off mode and auto shut-off
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#NurseryEssentials #BabyRegistry #NurseryIdeas #BabyShowerGift #NurseryDecor #amazonfinds #founditonamazon
+```
+
+## item_20261213_03 Amagic Flameless LED Tea Lights, Warm White, 12 Pack
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261213_03.jpg
+
+```
+Flameless LED Tea Lights | Cozy Christmas Table Decor Ideas
+
+Battery-operated LED tea lights with a warm white glow and a flat top you can decorate. Batteries are already installed and each one lasts about 100 hours, so you get candlelight anywhere without an open flame.
+
+✨ 12 warm white LED tea lights, batteries included
+✨ About 100 hours of light per battery
+✨ Flat top you can decorate for parties and holidays
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#ChristmasDecor #CozyHome #HolidayTablescape #CandleDecor #WinterDecor #amazonfinds #founditonamazon
+```
+
+## item_20261213_04 Dreams Cloud Socks Fuzzy Crew Socks for Women, Stone, 1 Pair
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261213_04.jpg
+
+```
+Fuzzy Cloud Socks | Cozy Stocking Stuffers for Women
+
+Ultra-plush, shed-free knit socks that feel like walking on clouds. Each pair comes in a cotton drawstring gift bag, so they're ready to give with no wrapping needed.
+
+✨ Thick, plush and shed-free knit
+✨ Comes in a cotton drawstring gift bag
+✨ One size fits women's shoe sizes 5 to 11
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#StockingStuffers #GiftsForHer #CozySocks #SelfCareGifts #ChristmasGiftIdeas #amazonfinds #founditonamazon
+```
+
+## item_20261213_05 Olay Super Serum 5-in-1 Glow Serum, 1 fl oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261213_05.jpg
+
+```
+Olay Super Serum | Glow Serum for a Smooth, Radiant Look
+
+A lightweight, velvety serum with niacinamide, vitamin C, collagen peptide, vitamin E and AHA. It hydrates and leaves skin looking smoother, more even and glowy.
+
+✨ Niacinamide, vitamin C, collagen peptide, vitamin E and AHA
+✨ Lightweight, velvety texture for morning and night
+✨ Hydrates for a smooth, glowy look
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#SkincareRoutine #GlowySkin #FaceSerum #Olay #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261213_06 EADEM Le Chouchou Tinted Lip Balm, Fig Sauce
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261213_06.jpg
+
+```
+EADEM Tinted Lip Balm in Fig Sauce | Glossy Stocking Stuffer
+
+A glossy tinted lip balm with açaí and mongongo butters that feels like a lip mask, a gentle polish and a shine in one. The Fig Sauce shade adds a sheer, elegant berry tint.
+
+✨ Açaí and mongongo butters for soft-feeling lips
+✨ Gentle exfoliating enzymes for a smooth look
+✨ Sheer Fig Sauce tint with a non-sticky glossy finish
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#LipGloss #LipCare #StockingStuffers #MakeupFinds #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261213_07 Estée Lauder Beautiful Perfumed Body Lotion, 8.4 fl oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261213_07.jpg
+
+```
+Estée Lauder Beautiful Body Lotion | Luxe Floral Gift for Her
+
+A lightweight body lotion with coconut and jojoba seed oil, softly scented with Beautiful's bouquet of rose, lily, tuberose and orange flower. Smooth it on after a shower to layer with the matching perfume.
+
+✨ Lightweight, smoothing hydration that absorbs quickly
+✨ Notes of rose, lily, tuberose and orange flower
+✨ Made without parabens and phthalates
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#GiftsForHer #BodyCare #EsteeLauder #FloralScent #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261213_08 LANEIGE Bespoke Lip Sleeping Mask, Berry & Champagne
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261213_08.jpg
+
+```
+LANEIGE Lip Sleeping Mask Berry & Champagne | Stocking Stuffer
+
+LANEIGE's cult overnight lip mask in a two-scent swirl of Berry and Champagne. Smooth on a generous layer before bed and wake up to soft, smooth-looking lips.
+
+✨ Two-scent swirl: Berry and Champagne
+✨ Shea butter, coconut oil and murumuru butter
+✨ Overnight lip mask or a smoothing base before lipstick
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#LipMask #LANEIGE #StockingStuffers #KoreanSkincare #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261213_09 Homechoice Decor Ruched Blackout Curtains with Butterfly Details, White, 54 x 84 in, 2 Panels
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261213_09.jpg
+
+```
+Romantic White Ruffle Curtains | Cottage Bedroom Decor Ideas
+
+Romantic white curtains with soft ruching and three rows of handcrafted butterfly-flower details. A blackout lining dims bright light, and they arrive in a gift box.
+
+✨ Ruching and handcrafted butterfly-flower details
+✨ Blackout lining dims sunlight
+✨ Set of 2 panels, 54 x 84 in, rod pocket, machine washable
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#BedroomDecor #CottageCore #RomanticBedroom #CurtainIdeas #CozyBedroom #amazonfinds #founditonamazon
+```
