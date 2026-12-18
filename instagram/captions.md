@@ -1961,3 +1961,243 @@ As an Amazon Associate I earn from qualifying purchases.
 
 #KitchenOrganization #FarmhouseKitchen #LazySusan #HomeOrganization #KitchenDecor #amazonfinds #founditonamazon
 ```
+
+## item_20261218_01 Tangle Teezer Ultimate Detangler Brush, Apricot Blaze
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_01.jpg
+
+```
+Tangle Teezer Detangler Brush | Easy Hair Care Routine Upgrade
+
+The cult detangling brush with two-tier flexible teeth for straight to wavy hair. It glides through wet or dry hair with less pulling and helps spread conditioner and masks evenly.
+
+✨ Two-tier teeth: long to detangle, short to smooth
+✨ Glides through wet or dry hair with less pulling
+✨ Great for spreading conditioner and masks
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#HairCare #HairBrush #HairCareRoutine #TangleTeezer #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261218_02 Whaline Velvet Scrunchies, Blush Colors, 12 Pack
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_02.jpg
+
+```
+Blush Velvet Scrunchies Set | Cute Galentine's Day Gift Idea
+
+Twelve soft velvet scrunchies in a blush and pink palette. They hold ponytails and buns gently and look pretty on your wrist, and the set is easy to share for Galentine's or a bridesmaid gift.
+
+✨ 12 velvet scrunchies in blush and pink shades
+✨ Soft and gentle on all hair types
+✨ Easy to share for Galentine's, bridal parties and favors
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#Scrunchies #GalentinesDay #HairAccessories #PinkAesthetic #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261218_03 Rosa Acca Rose Skin Care & Spa Gift Set, 23 Pieces
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_03.jpg
+
+```
+Rose Spa Gift Set | At-Home Spa Night Ideas for Her
+
+A head-to-toe rose spa set with day and night creams, sheet masks, a clay mask, serum, oils, bath bombs, a gua sha and more. Everything you need for a pampering spa night at home.
+
+✨ 23 pieces: creams, masks, serum, oils and bath bombs
+✨ Rose scent with shea butter, argan oil and hyaluronic acid
+✨ Includes a gua sha, bath puff and gift card
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#SpaNight #SelfCare #GiftsForHer #SkincareRoutine #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261218_04 LANEIGE Glaze Craze Tinted Lip Serum Mini Trio
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_04.jpg
+
+```
+LANEIGE Glaze Craze Lip Serum Mini Trio | Glossy Lip Picks
+
+Three mini tinted lip serums in Cinnamon Sugar, Strawberry Sprinkle and Rose Jam. Each one gives cushiony hydration and a glossy, glazed finish, alone or over lipstick.
+
+✨ Mini trio: Cinnamon Sugar, Strawberry Sprinkle, Rose Jam
+✨ Cushiony hydration with a glossy, glazed finish
+✨ Wear alone or over lip color
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#LipGloss #LANEIGE #LipCare #KoreanBeauty #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261218_05 Sol de Janeiro Cheirosa 62 Hair & Body Perfume Mist, 8.1 fl oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_05.jpg
+
+```
+Sol de Janeiro Cheirosa 62 Mist | Warm Vanilla Scent Everyone Loves
+
+The famous warm gourmand mist with notes of pistachio, salted caramel and vanilla. Spritz it on hair and body any time for a cozy, sweet scent that feels like summer all year.
+
+✨ Notes of pistachio, salted caramel and vanilla
+✨ For hair and body, any time of day
+✨ Layer with other Sol de Janeiro mists
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#SolDeJaneiro #BodyMist #VanillaScent #PerfumeCollection #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261218_06 nodpod Silk Weighted Eye Mask, Petal
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_06.jpg
+
+```
+nodpod Silk Weighted Eye Mask | Cozy Self-Care Night Routine Idea
+
+A strapless eye mask with four gently weighted pods, mulberry silk on one side and soft velvet on the other. It blocks light and drapes comfortably for a cozy wind-down at home or on the go.
+
+✨ Four gently weighted pods; no straps or Velcro
+✨ 22 momme mulberry silk and soft velvet sides
+✨ Machine washable; great for travel
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#SelfCare #NightRoutine #SelfCareNight #SilkEyeMask #CozyVibes #amazonfinds #founditonamazon
+```
+
+## item_20261218_07 Heart Valentine's Throw Pillow Covers, Pink, 18 x 18 in, Set of 2
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_07.jpg
+
+```
+Pink Heart Pillow Covers | Easy Valentine's Day Decor Ideas
+
+Two plush pink pillow covers with a sweet heart design. Zip them onto your 18 x 18 inserts for an easy Valentine's refresh on the sofa or bed.
+
+✨ Set of 2, 18 x 18 in; inserts not included
+✨ Soft textured pink with a heart design
+✨ Hidden zipper for easy changes and washing
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#ValentinesDecor #ValentinesDay #PinkDecor #CozyLivingRoom #HomeDecor #amazonfinds #founditonamazon
+```
+
+## item_20261218_08 EverFoams Women's Fuzzy Memory Foam Slippers, Cream White
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_08.jpg
+
+```
+Fuzzy Memory Foam Slippers | Cozy Winter Must-Have for Her
+
+Fuzzy, wool-like house slippers with a cloud-soft memory foam footbed and a non-slip sole. Easy to slip on and washable, they make every winter morning feel cozy.
+
+✨ Plush, wool-like upper with soft lining
+✨ Cushy 80D memory foam footbed
+✨ Non-slip sole; hand or machine washable
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#CozyVibes #WinterEssentials #GiftsForHer #CozyHome #Slippers #amazonfinds #founditonamazon
+```
+
+## item_20261218_09 Over-the-Door Hanging Organizer with Mesh Pockets, Beige, 4 Tier
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_09.jpg
+
+```
+Over-the-Door Organizer | Small Nursery Storage Ideas
+
+A four-tier fabric organizer that hangs over a door with metal hooks. Roomy pockets and mesh side pockets hold diapers, blankets, toys or clothes without using any floor space.
+
+✨ 4 roomy pockets plus 6 mesh side pockets
+✨ Reinforced bottom holds up to 40 lb
+✨ Hooks fit most doors; uses no floor space
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#NurseryOrganization #SmallNursery #NurseryStorage #NurseryIdeas #HomeOrganization #amazonfinds #founditonamazon
+```
+
+## item_20261218_10 Anua Azelaic Acid 10 Hyaluron Serum, 1.01 fl oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_10.jpg
+
+```
+Anua Azelaic Acid Serum | K-Beauty Pick for Smooth-Looking Skin
+
+A lightweight, watery K-beauty serum with 10% azelaic acid, three types of hyaluronic acid and panthenol. Its soft green tint and fragrance-free formula leave skin feeling hydrated and looking smoother and more even.
+
+✨ 10% azelaic acid with 3 types of hyaluronic acid
+✨ Lightweight, watery texture that layers easily
+✨ Green-tinted, fragrance-free, non-comedogenic
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#KBeauty #KoreanSkincare #SkincareRoutine #Anua #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261218_11 Lancôme Bi-Facil Double-Action Eye Makeup Remover, 4.2 fl oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_11.jpg
+
+```
+Lancôme Bi-Facil Eye Makeup Remover | Easy Nighttime Routine
+
+Lancôme's award-winning two-phase eye makeup remover. Shake to blend the oil and water layers, then sweep away waterproof mascara and long-wear liner without rubbing or a greasy feel.
+
+✨ Dual-phase oil and water formula
+✨ Removes waterproof mascara and long-wear liner
+✨ Leaves the eye area feeling fresh, never greasy
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#MakeupRemover #SkincareRoutine #Lancome #NightRoutine #BeautyFinds #amazonfinds #founditonamazon
+```
+
+## item_20261218_12 Dolce&Gabbana Light Blue Eau de Toilette for Women, 0.33 fl oz
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261218_12.jpg
+
+```
+Dolce&Gabbana Light Blue Mini | Fresh Perfume for Her
+
+A travel-size bottle of the iconic Light Blue fragrance. Fresh, fruity and floral, it captures a breezy Mediterranean summer day and fits easily in your purse.
+
+✨ Iconic fresh, fruity floral scent
+✨ Travel-friendly 0.33 oz size
+✨ Easy to carry in a purse or makeup bag
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#Perfume #PerfumeCollection #GiftsForHer #FreshScent #BeautyFinds #amazonfinds #founditonamazon
+```
