@@ -214,6 +214,44 @@
     .card .summary { color: var(--muted); font-size: 0.95rem; font-weight: 300; }
     .card .btn { margin-top: auto; width: 100%; }
 
+    /* Self-care cross-sell (Nursery & Cozy product pages -> Beauty picks) */
+    #selfcare { padding: 0 0 56px; }
+    .selfcare-box {
+      background: linear-gradient(160deg, #fbf1ec 0%, var(--beige) 100%);
+      border: 1px solid var(--beige-deep); border-radius: var(--radius);
+      padding: 34px 30px 30px;
+    }
+    .selfcare-head { text-align: center; max-width: 620px; margin: 0 auto 26px; }
+    .selfcare-head h2 {
+      font-family: var(--serif); font-weight: 500; font-size: clamp(1.8rem, 3.6vw, 2.4rem);
+      line-height: 1.15; margin: 8px 0 8px;
+    }
+    .selfcare-head h2 em { color: var(--accent); }
+    .selfcare-head p { color: var(--muted); font-weight: 300; }
+    .mini-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .mini-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+      padding: 10px; text-decoration: none; display: flex; flex-direction: column;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .mini-card:hover, .mini-card:focus-visible { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .mini-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .mini-card .visual { aspect-ratio: 4 / 5; }
+    .mini-card:hover .visual img { transform: scale(1.03); }
+    .mini-card .visual .badge { top: 10px; left: 10px; font-size: 0.62rem; padding: 4px 9px; }
+    .mini-card .initial { font-size: 5rem; }
+    .mini-card h3 {
+      font-family: var(--serif); font-weight: 600; font-size: 1.12rem; line-height: 1.2;
+      margin: 12px 4px 10px;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .mini-card .more {
+      margin: auto 4px 4px; font-size: 0.85rem; font-weight: 500; color: var(--accent-dark);
+      letter-spacing: 0.02em;
+    }
+    .mini-card .more .arrow { display: inline-block; transition: transform .2s ease; }
+    .mini-card:hover .more .arrow { transform: translateX(3px); }
+
     .state { text-align: center; color: var(--muted); padding: 40px 0; }
 
     /* Footer */
@@ -240,6 +278,8 @@
       .featured-body { padding: 14px 6px 8px; }
       .featured-body .btn { width: 100%; }
       .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+      .mini-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .selfcare-box { padding: 26px 14px 16px; }
       body.has-sticky .sticky-cta { display: block; }
       body.has-sticky footer { padding-bottom: 110px; }
     }
@@ -282,6 +322,8 @@
     </section>
 
     <section id="featured" class="wrap" hidden aria-label="Featured Pick"></section>
+
+    <section id="selfcare" class="wrap" hidden aria-labelledby="selfcare-title"></section>
 
     <section id="list" class="wrap">
       <div class="section-head"><h2 id="list-title">Our Favorite Picks</h2></div>
@@ -422,6 +464,62 @@
         el.hidden = false;
       }
 
+      // Nursery & Cozy product pages: suggest a few Beauty picks as a little self-care treat.
+      // Copy stays appearance/mood-only (no skin-result claims).
+      const SELFCARE = {
+        "dreamy nursery": {
+          eyebrow: "While You Nest",
+          title: "A Little Treat for <em>You</em>, Mama",
+          text: "Getting the nursery ready is a labor of love. Save a quiet moment for yourself, too, with these soft, pretty self-care picks."
+        },
+        "cozy decor": {
+          eyebrow: "Make It a Ritual",
+          title: "Cozy Night <em>Self-Care</em> Picks",
+          text: "Pair your cozy corner with a few little luxuries for slow, pampering evenings at home."
+        }
+      };
+      const SELFCARE_COUNT = 4;
+      const SEASON_OVER = /christmas|holiday|stocking/i; // keep past-season gifts out of this spot
+
+      // Same page always shows the same picks (seeded by the page's id), but different pages vary.
+      function seededPick(list, seedText, n) {
+        let h = 2166136261;
+        for (const ch of String(seedText)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); }
+        const rand = () => { h = Math.imul(h ^ (h >>> 15), 2246822507); h = Math.imul(h ^ (h >>> 13), 3266489909); h ^= h >>> 16; return (h >>> 0) / 4294967296; };
+        const a = list.slice();
+        for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+        return a.slice(0, n);
+      }
+
+      function renderSelfCare(featured, products) {
+        const copy = SELFCARE[String(featured.category || "").toLowerCase()];
+        if (!copy) return [];
+        const beauty = products.filter((p) => String(p.category || "").toLowerCase() === "beauty");
+        const fresh = beauty.filter((p) => !SEASON_OVER.test((p.badge || "") + " " + (p.title || "")));
+        const picks = seededPick(fresh.length >= SELFCARE_COUNT ? fresh : beauty, featured.id, SELFCARE_COUNT);
+        if (!picks.length) return [];
+        const el = document.getElementById("selfcare");
+        el.innerHTML =
+          '<div class="selfcare-box">' +
+            '<div class="selfcare-head">' +
+              '<p class="eyebrow">' + esc(copy.eyebrow) + "</p>" +
+              '<h2 id="selfcare-title">' + copy.title + "</h2>" +
+              "<p>" + esc(copy.text) + "</p>" +
+            "</div>" +
+            '<div class="mini-grid">' +
+              picks.map((p) =>
+                '<a class="mini-card" href="' + detailLink(p) + '">' +
+                  visual(p) +
+                  "<h3>" + esc(p.title) + "</h3>" +
+                  '<span class="more">See the pick <span class="arrow" aria-hidden="true">→</span></span>' +
+                "</a>"
+              ).join("") +
+            "</div>" +
+          "</div>";
+        el.hidden = false;
+        return picks;
+      }
+
       function renderGrid(items) {
         const grid = document.getElementById("grid");
         if (!items.length) {
@@ -466,7 +564,8 @@
           setupStickyCta(featured);
           document.getElementById("list-title").textContent = "More Popular Picks";
           document.title = featured.title + " — The Curated Nest";
-          renderGrid(products.filter((p) => p !== featured));
+          const selfCare = renderSelfCare(featured, products);
+          renderGrid(products.filter((p) => p !== featured && !selfCare.includes(p)));
         } else {
           renderGrid(products);
         }
