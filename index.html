@@ -188,6 +188,14 @@
     }
     .featured-body .summary { color: var(--muted); font-size: 1.05rem; font-weight: 300; margin-top: 10px; }
     .featured-body .btn { padding: 16px 30px; font-size: 1rem; }
+    /* PC: put the Amazon button at the top of the text column, level with the photo */
+    @media (min-width: 821px) {
+      .featured-card { align-items: start; }
+      .featured-body { display: flex; flex-direction: column; align-items: flex-start; padding-top: 0; }
+      .featured-body > * { max-width: 100%; }
+      .featured-body .body-cta { order: -1; width: 100%; margin-bottom: 24px; }
+      .featured-body .body-cta .fine { margin-top: 10px; }
+    }
     .fine { font-size: 0.78rem; color: var(--muted); margin-top: 12px; }
 
     /* Grid */
@@ -405,8 +413,10 @@
               category(p) +
               '<p class="summary">' + esc(p.summary) + "</p>" +
               points(p) +
-              cta(p) +
-              '<p class="fine">Opens Amazon.com in a new tab. Price and availability may vary. Photo is a styled illustration; see Amazon for actual product images.</p>' +
+              '<div class="body-cta">' +
+                cta(p) +
+                '<p class="fine">Opens Amazon.com in a new tab. Price and availability may vary. Photo is a styled illustration; see Amazon for actual product images.</p>' +
+              "</div>" +
             "</div>" +
           "</article>";
         el.hidden = false;
