@@ -847,9 +847,9 @@ As an Amazon Associate I earn from qualifying purchases.
 画像: https://hiro202610.github.io/picks/instagram/item_20261125_12.jpg
 
 ```
-Estée Lauder Pleasures Intense Perfume | Floral Fragrance Gift for Her
+Estée Lauder Pleasures Intense Perfume | Soft Floral Fragrance for Her
 
-A soft, feminine floral with peony, pink tiger lily and jasmine over warm maple wood and vanilla. It's a classic fragrance that makes a beautiful holiday gift.
+A soft, feminine floral with peony, pink tiger lily and jasmine over warm maple wood and vanilla. A classic fragrance to wear every day or give as a romantic gift.
 
 ✨ Top notes: green lily, peony and cassis
 ✨ Heart notes: Moroccan rose, pink tiger lily and jasmine
@@ -859,7 +859,7 @@ A soft, feminine floral with peony, pink tiger lily and jasmine over warm maple 
 
 As an Amazon Associate I earn from qualifying purchases.
 
-#PerfumeGift #GiftsForHer #FloralPerfume #ChristmasGiftIdeas #BeautyFinds #amazonfinds #founditonamazon
+#Perfume #FloralPerfume #GiftsForHer #ValentinesGift #BeautyFinds #amazonfinds #founditonamazon
 ```
 
 ## item_20261125_13 Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, Champagne Shimmer
