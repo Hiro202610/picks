@@ -2201,3 +2201,43 @@ As an Amazon Associate I earn from qualifying purchases.
 
 #Perfume #PerfumeCollection #GiftsForHer #FreshScent #BeautyFinds #amazonfinds #founditonamazon
 ```
+
+## item_20261116_14 COSRX Advanced Snail 96 Mucin Power Essence
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261116_14.jpg
+
+```
+COSRX Snail Mucin Essence | Viral K-Beauty Hydration for a Dewy Glass-Skin Look
+
+The iconic K-beauty essence loved for its lightweight, hydrating feel and that dewy, glass-skin look. A few drops before moisturizer is all it takes to make skin feel bouncy and refreshed.
+
+✨ 96% snail secretion filtrate essence
+✨ Lightweight, fast-absorbing hydration
+✨ One of Amazon's longtime top K-beauty sellers
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#KBeauty #SnailMucin #GlassSkin #SkincareRoutine #BeautyFinds #COSRX #koreanskincare #amazonfinds #founditonamazon
+```
+
+## item_20261116_15 medicube Zero Pore Pads 2.0
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261116_15.jpg
+
+```
+medicube Zero Pore Pads 2.0 | Viral K-Beauty Toner Pads for Smooth-Looking Skin
+
+Dual-textured toner pads that make it easy to give skin a smooth, refined-looking finish. Swipe one on after cleansing for a quick, satisfying step in your K-beauty routine.
+
+✨ Dual-texture pads for gentle exfoliation and toning
+✨ Formulated with AHA and BHA
+✨ Quick, mess-free swipe after cleansing
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#KBeauty #TonerPads #SkincareRoutine #SmoothSkin #BeautyFinds #amazonfinds #founditonamazon
+```
