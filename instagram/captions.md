@@ -2241,3 +2241,23 @@ As an Amazon Associate I earn from qualifying purchases.
 
 #KBeauty #TonerPads #SkincareRoutine #SmoothSkin #BeautyFinds #amazonfinds #founditonamazon
 ```
+
+## item_20261223_11 C&AHOME 16-Cube Storage Organizer, Pink
+
+画像: https://hiro202610.github.io/picks/instagram/item_20261223_11.jpg
+
+```
+Pink Cube Storage Shelf | Girls Room Organization Ideas
+
+A pink modular cube shelf for books, toys, bags and baskets. Build it as one tall unit or split it into the layout that suits your room.
+
+✨ 16 cubes, each 11.8 inches
+✨ Holds up to 11 lb per cube
+✨ Modular design for different layouts
+
+🛒 Shop it: tap the link in my bio → The Curated Nest
+
+As an Amazon Associate I earn from qualifying purchases.
+
+#GirlsRoomIdeas #ToyStorage #NurseryOrganization #PinkRoom #KidsRoomDecor #amazonfinds #founditonamazon
+```
