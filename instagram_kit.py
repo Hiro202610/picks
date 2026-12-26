@@ -79,7 +79,7 @@ def main():
         print(f"✅ {i}  本文{len(cap)}文字")
     md_path.write_text(md, encoding="utf-8")
     subprocess.run(["git", "add", "instagram", "instagram_kit.py"], cwd=a.ROOT, check=True)
-    subprocess.run(["git", "commit", "-q", "-m", f"Add Instagram kit: {', '.join(ids)}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"], cwd=a.ROOT, check=True)
+    subprocess.run(["git", "commit", "-q", "-m", f"Add Instagram kit: {', '.join(ids)}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"], cwd=a.ROOT, check=True)
     subprocess.run(["git", "push", "-q"], cwd=a.ROOT, check=True)
     print(f"🚀 push済み。スマホで開く: https://github.com/Hiro202610/picks/blob/main/instagram/captions.md")
 
